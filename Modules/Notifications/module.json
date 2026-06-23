@@ -1,0 +1,12 @@
+{
+    "name": "Notifications",
+    "alias": "notifications",
+    "description": "Notification delivery module",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Notifications\\Providers\\NotificationsServiceProvider",
+        "Modules\\Notifications\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,8 @@
+{
+    "name": "modules/inventory",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Inventory\\": "app/"
+        }
+    }
+}

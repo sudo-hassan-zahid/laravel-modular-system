@@ -1,0 +1,12 @@
+{
+    "name": "Reports",
+    "alias": "reports",
+    "description": "Reports module",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Reports\\Providers\\ReportsServiceProvider",
+        "Modules\\Reports\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

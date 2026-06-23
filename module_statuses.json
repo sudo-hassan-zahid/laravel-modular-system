@@ -1,0 +1,9 @@
+{
+    "Blog": true,
+    "Users": true,
+    "Notifications": true,
+    "Inventory": true,
+    "Orders": true,
+    "Billing": true,
+    "Reports": true
+}

@@ -1,0 +1,12 @@
+{
+    "name": "Users",
+    "alias": "users",
+    "description": "User and identity module",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Users\\Providers\\UsersServiceProvider",
+        "Modules\\Users\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

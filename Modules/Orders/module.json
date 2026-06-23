@@ -1,0 +1,12 @@
+{
+    "name": "Orders",
+    "alias": "orders",
+    "description": "Orders module",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Orders\\Providers\\OrdersServiceProvider",
+        "Modules\\Orders\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

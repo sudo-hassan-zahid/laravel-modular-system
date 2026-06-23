@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: laravel-modular-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: laravel_modular
+      POSTGRES_USER: laravel
+      POSTGRES_PASSWORD: secret
+    ports:
+      - "6000:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

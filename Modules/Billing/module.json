@@ -1,0 +1,12 @@
+{
+    "name": "Billing",
+    "alias": "billing",
+    "description": "Billing module",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Billing\\Providers\\BillingServiceProvider",
+        "Modules\\Billing\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

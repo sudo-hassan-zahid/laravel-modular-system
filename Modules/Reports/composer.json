@@ -1,0 +1,8 @@
+{
+    "name": "modules/reports",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Reports\\": "app/"
+        }
+    }
+}
